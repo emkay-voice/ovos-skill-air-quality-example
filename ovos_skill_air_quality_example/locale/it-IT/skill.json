@@ -16,5 +16,6 @@
     "uv",
     "open-meteo",
     "emkay"
-  ]
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-air-quality-example/main/icon.png"
 }
